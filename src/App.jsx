@@ -115,7 +115,7 @@ function App() {
     <div className="menu-container" ref={menuRef}>
       <div className="title-container">
         <h1 className="game-title" ref={titleRef}>
-          🌟 Biblical Journey 🌟
+          🌟 Biblical Race Quest 🌟
         </h1>
         <p className="game-subtitle">
           Race through biblical history with Hangman and Trivia!
@@ -409,6 +409,11 @@ function App() {
       {gameState === 'gameComplete' && renderGameComplete()}
       {gameState === 'levelLoss' && renderLevelLoss()}
       {gameState === 'contentManager' && renderContentManager()}
+      
+      {/* Footer with copyright */}
+      <footer className="app-footer">
+        <p>&copy; {new Date().getFullYear()} Coriano Harris - <a href="https://corianoharris.com" target="_blank" rel="noopener noreferrer">corianoharris.com</a></p>
+      </footer>
     </div>
   );
 }

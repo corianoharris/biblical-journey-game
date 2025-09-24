@@ -1,6 +1,8 @@
-# Biblical Journey React Game
+# Biblical Race Quest
 
 A fun and educational racing game where players compete against biblical characters through trivia questions and hangman challenges based on biblical stories.
+
+## © 2025 Coriano Harris - [corianoharris.com](https://corianoharris.com)
 
 ## 🎮 How to Play
 
